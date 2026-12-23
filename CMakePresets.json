@@ -1,0 +1,163 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "windows-msvc",
+      "displayName": "Windows MSVC x64 (multi-config)",
+      "generator": "Ninja Multi-Config",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_CONFIGURATION_TYPES": "Debug;Release",
+        "CMAKE_TOOLCHAIN_FILE": "$penv{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "VCPKG_TARGET_TRIPLET": "x64-windows"
+      }
+    },
+    {
+      "name": "windows-msvc-exe",
+      "displayName": "Windows MSVC x64 single-file exe (static)",
+      "description": "Statically linked, CRT-free-of-redistributables SpaceVivor.exe with data/ and assets/ embedded. Output is copied to exe/.",
+      "generator": "Ninja Multi-Config",
+      "binaryDir": "${sourceDir}/build-exe",
+      "cacheVariables": {
+        "CMAKE_CONFIGURATION_TYPES": "Release",
+        "CMAKE_TOOLCHAIN_FILE": "$penv{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "VCPKG_TARGET_TRIPLET": "x64-windows-static-release",
+        "SPACEVIVOR_SINGLE_EXE": "ON",
+        "BUILD_TESTING": "OFF"
+      }
+    },
+    {
+      "name": "windows-msvc-demo",
+      "displayName": "Windows MSVC x64 demo (optimized + dev-tool)",
+      "description": "Optimized SpaceVivor-Demo.exe with the dev-tool. Runs from the repo and reads data/ and assets/ directly.",
+      "generator": "Ninja Multi-Config",
+      "binaryDir": "${sourceDir}/build-demo",
+      "cacheVariables": {
+        "CMAKE_CONFIGURATION_TYPES": "Release",
+        "CMAKE_TOOLCHAIN_FILE": "$penv{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "VCPKG_TARGET_TRIPLET": "x64-windows",
+        "SPACEVIVOR_DEVTOOL": "ON",
+        "BUILD_TESTING": "OFF"
+      }
+    },
+    {
+      "name": "windows-msvc-asan",
+      "displayName": "Windows MSVC x64 + AddressSanitizer",
+      "description": "Instruments project sources with /fsanitize=address. Uses its own build tree; vcpkg dependencies are restored from the binary cache and stay uninstrumented, which is the supported MSVC ASan configuration.",
+      "generator": "Ninja Multi-Config",
+      "binaryDir": "${sourceDir}/build-asan",
+      "cacheVariables": {
+        "CMAKE_CONFIGURATION_TYPES": "Release",
+        "CMAKE_TOOLCHAIN_FILE": "$penv{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+        "VCPKG_TARGET_TRIPLET": "x64-windows",
+        "CMAKE_CXX_FLAGS": "/fsanitize=address /Z7",
+        "CMAKE_EXE_LINKER_FLAGS": "/INCREMENTAL:NO /DEBUG"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "debug",
+      "configurePreset": "windows-msvc",
+      "configuration": "Debug"
+    },
+    {
+      "name": "release",
+      "configurePreset": "windows-msvc",
+      "configuration": "Release"
+    },
+    {
+      "name": "game-release",
+      "displayName": "Release game only",
+      "configurePreset": "windows-msvc",
+      "configuration": "Release",
+      "targets": ["SpaceVivor"]
+    },
+    {
+      "name": "asan",
+      "configurePreset": "windows-msvc-asan",
+      "configuration": "Release"
+    },
+    {
+      "name": "exe",
+      "displayName": "Single-file exe",
+      "configurePreset": "windows-msvc-exe",
+      "configuration": "Release",
+      "targets": ["SpaceVivor"]
+    },
+    {
+      "name": "demo",
+      "displayName": "Demo exe with dev-tool",
+      "configurePreset": "windows-msvc-demo",
+      "configuration": "Release",
+      "targets": ["SpaceVivor"]
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "debug",
+      "configurePreset": "windows-msvc",
+      "configuration": "Debug",
+      "output": { "outputOnFailure": true }
+    },
+    {
+      "name": "release",
+      "configurePreset": "windows-msvc",
+      "configuration": "Release",
+      "output": { "outputOnFailure": true }
+    },
+    {
+      "name": "asan",
+      "configurePreset": "windows-msvc-asan",
+      "configuration": "Release",
+      "output": { "outputOnFailure": true }
+    }
+  ],
+  "workflowPresets": [
+    {
+      "name": "debug",
+      "steps": [
+        { "type": "configure", "name": "windows-msvc" },
+        { "type": "build", "name": "debug" },
+        { "type": "test", "name": "debug" }
+      ]
+    },
+    {
+      "name": "release",
+      "steps": [
+        { "type": "configure", "name": "windows-msvc" },
+        { "type": "build", "name": "release" },
+        { "type": "test", "name": "release" }
+      ]
+    },
+    {
+      "name": "game-release",
+      "steps": [
+        { "type": "configure", "name": "windows-msvc" },
+        { "type": "build", "name": "game-release" }
+      ]
+    },
+    {
+      "name": "exe",
+      "steps": [
+        { "type": "configure", "name": "windows-msvc-exe" },
+        { "type": "build", "name": "exe" }
+      ]
+    },
+    {
+      "name": "demo",
+      "steps": [
+        { "type": "configure", "name": "windows-msvc-demo" },
+        { "type": "build", "name": "demo" }
+      ]
+    },
+    {
+      "name": "asan",
+      "steps": [
+        { "type": "configure", "name": "windows-msvc-asan" },
+        { "type": "build", "name": "asan" },
+        { "type": "test", "name": "asan" }
+      ]
+    }
+  ]
+}

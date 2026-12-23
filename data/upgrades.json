@@ -1,0 +1,41 @@
+{
+  "_comment": "Per-stack strength of the in-run upgrade cards. Card descriptions shown to the player are generated from these numbers, so the two cannot disagree.",
+  "tuning": {
+    "all_damage_per_stack": 0.10,
+    "xp_per_stack": 0.20,
+    "dash_duration_per_stack": 0.10,
+
+    "all_cdr_per_stack": 0.1,
+    "all_cdr_floor": 0.5,
+    "dash_cdr_per_stack": 0.10,
+    "dash_cdr_floor": 0.3,
+    "ghost_form_per_stack": 0.04,
+    "ghost_form_floor": 0.6,
+
+    "med_drop_base": 1.06,
+
+    "rage_core_per_stack": 0.30,
+    "rage_core_hp_threshold": 0.50,
+    "weapon_synergy_per_stack": 0.02,
+
+    "twin_volley_per_stack": 0.08,
+    "twin_volley_cap": 4,
+    "piercing_per_stack": 0.08,
+    "piercing_cap": 4,
+    "blast_per_stack": 0.06,
+    "blast_cap": 4,
+    "blast_radius": 50.0,
+    "blast_damage_mult": 0.25,
+    "point_blank_per_stack": 0.10,
+    "point_blank_cap": 3,
+    "point_blank_range": 144.0,
+    "frost_slow_per_stack": 0.15,
+    "frost_floor": 0.55,
+    "frost_seconds": 1.2,
+    "frost_boss_factor": 0.5,
+
+    "ship_volley_base": 0.16,
+    "ship_pierce_base": 0.16,
+    "ship_blast_base": 0.12
+  }
+}

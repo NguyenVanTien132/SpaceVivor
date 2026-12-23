@@ -1,0 +1,149 @@
+{
+  "camera": {
+    "base_height": 540,
+    "base_width": 960,
+    "follow_speed": 3.0,
+    "zoom": 0.5
+  },
+  "gem_drops": {
+    "tier_shift_per_level": 0.5
+  },
+  "contact_damage": {
+    "query_radius_extra": 80.0,
+    "size_coeff": 0.75,
+    "tick_interval": 0.4
+  },
+  "enemy_dash_damage_reduction": {
+    "boss": 0.6,
+    "regular_enemy": 0.4
+  },
+  "ec_formula": {
+    "B": 20.0,
+    "M": 200.0,
+    "k": 40.0,
+    "r": 0.03,
+    "w": 0.6
+  },
+  "gem_tiers": [
+    {
+      "experience": 1.0,
+      "lifetime": 35.0,
+      "tier": 1
+    },
+    {
+      "experience": 2.0,
+      "lifetime": 50.0,
+      "tier": 2
+    },
+    {
+      "experience": 4.0,
+      "lifetime": 65.0,
+      "tier": 3
+    }
+  ],
+  "health_pickup": {
+    "heal_amount": 75.0,
+    "lifetime": 25.0,
+    "max_count": 2,
+    "probability": 0.35,
+    "wait_max": 50.0,
+    "wait_min": 30.0
+  },
+  "hazards": {
+    "asteroid": {
+      "max_count": 30,
+      "start_count": 3,
+      "count_per_level": 1.2,
+      "unlock_level": 2,
+      "first_spawn_delay": 5.0,
+      "spawn_interval_min": 0.857,
+      "spawn_interval_max": 1.429,
+      "speed_min": 44.0,
+      "speed_max": 76.0,
+      "radius_min": 14.0,
+      "radius_max": 32.0,
+      "damage": 28.0,
+      "damage_cap": 36.0,
+      "spawn_margin": 80.0
+    },
+    "black_hole": {
+      "max_count": 3,
+      "unlock_level": 1,
+      "first_spawn_delay": 40.0,
+      "spawn_interval_min": 34.0,
+      "spawn_interval_max": 50.0,
+      "blast_damage": 88.0,
+      "spawn_distance_min": 340.0,
+      "spawn_distance_max": 440.0
+    },
+    "boss_mine": {
+      "max_count": 128,
+      "damage": 62.0,
+      "lifetime": 60.0,
+      "arming_seconds": 0.75,
+      "warning_seconds": 0.85,
+      "sensor_radius": 170.0,
+      "blast_radius": 118.0
+    },
+    "enemy_mine": {
+      "max_count": 16,
+      "damage": 45.0,
+      "lifetime": 18.0,
+      "arming_seconds": 0.5,
+      "warning_seconds": 0.7,
+      "sensor_radius": 125.0,
+      "blast_radius": 85.0
+    }
+  },
+  "magnet": {
+    "easing_acceleration_weight": 0.9,
+    "easing_min_speed_fraction": 0.4,
+    "max_speed": 1000.0,
+    "stall_distance_sq_threshold": 0.003,
+    "magnetized_speed_mult": 3.0,
+    "magnetized_speed_min": 3000.0
+  },
+  "magnet_boost": {
+    "gem_threshold": 95,
+    "lifetime": 45.0,
+    "max_count": 1,
+    "post_spawn_delay": 75.0,
+    "wait_max": 45.0,
+    "wait_min": 30.0
+  },
+  "physics": {
+    "enemy_separation_strength": 450.0,
+    "spatial_hash_cell_size": 128.0,
+    "bullet_query_padding": 40.0
+  },
+  "player": {
+    "acceleration": 10.0,
+    "dash_steer_deadzone_threshold": 0.01,
+    "dash_buffer_window": 0.1,
+    "dash_cooldown": 6,
+    "dash_duration": 0.6,
+    "drag": 4.5,
+    "hp": 300.0,
+    "hud_timeout": 60.0,
+    "hud_delay": 1.5,
+    "hud_pickup_suppress_duration": 1.5,
+    "iframe_duration": 0.7,
+    "input_deadzone_threshold": 0.01,
+    "revive_hp_restore": 60.0,
+    "revive_iframe_duration": 2.0,
+    "weapon_drop_count": 3,
+    "weapon_owned_offer_bias": 0.1,
+    "weapon_rarity_weights": {
+      "common": 0.8,
+      "rare": 0.4,
+      "epic": 0.2
+    },
+    "weapon_pickup_lifetime": 60.0,
+    "weapon_spawn_margin": 80.0,
+    "magnet_radius": 192.0,
+    "level_xp_base": 50.0,
+    "level_xp_exponent": 1.25,
+    "hud_suppress_radius": 50.0,
+    "hud_resume_delay": 0.15
+  }
+}

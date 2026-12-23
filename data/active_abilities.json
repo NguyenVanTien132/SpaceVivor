@@ -1,0 +1,8 @@
+{
+  "overclock":   { "duration": 4.0, "haste": 1.7, "cooldown": 16.0 },
+  "time_freeze": { "duration": 3.0, "boss_damage_taken_mult": 0.5, "cooldown": 20.0 },
+  "suppression": {
+    "duration": 4.0, "boss_duration_mult": 1.0,
+    "resume_grace_min": 0.5, "resume_grace_max": 1.5, "cooldown": 22.0
+  }
+}

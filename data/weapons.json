@@ -1,0 +1,318 @@
+{
+  "weapons": [
+    {
+      "bullet_count": 3,
+      "bullet_lifetime": 1.4,
+      "cooldown": 0.5,
+      "damage": 100.0,
+      "effects": [
+        {
+          "p1": 0.1,
+          "p2": 1.5,
+          "type": "critical_hit"
+        }
+      ],
+      "id": 0,
+      "key": "short_gun",
+      "name": "short_gun",
+      "rarity": "common",
+      "spread_angle_deg": 6.0,
+      "targeting": "nearest",
+      "ultimate_def_id": 20,
+      "unlock_cost": 0
+    },
+    {
+      "bullet_count": 2,
+      "bullet_lifetime": 1.5,
+      "cooldown": 0.3,
+      "damage": 160.0,
+      "extra_shot_chance": 0.3,
+      "extra_shot_count": 3,
+      "id": 1,
+      "key": "scatter_gun",
+      "name": "scatter_gun",
+      "rarity": "common",
+      "spread_angle_deg": 60.0,
+      "targeting": "random",
+      "ultimate_def_id": 21,
+      "unlock_cost": 0
+    },
+    {
+      "bullet_count": 1,
+      "bullet_lifetime": 1.6,
+      "cooldown": 0.38,
+      "damage": 150.0,
+      "effects": [
+        {
+          "p1": 3.0,
+          "type": "pierce"
+        }
+      ],
+      "id": 2,
+      "key": "piercing_gun",
+      "name": "piercing_gun",
+      "rarity": "common",
+      "spread_angle_deg": 0.0,
+      "targeting": "line_max_boss",
+      "ultimate_def_id": 22,
+      "unlock_cost": 0,
+      "projectile_group": "fast"
+    },
+    {
+      "bullet_count": 2,
+      "bullet_lifetime": 2.2,
+      "cooldown": 1.0,
+      "damage": 120.0,
+      "effects": [
+        {
+          "p1": 130.0,
+          "p2": 1.0,
+          "p3": 1.0,
+          "type": "aoe"
+        }
+      ],
+      "id": 3,
+      "key": "bomb_gun",
+      "name": "bomb_gun",
+      "rarity": "common",
+      "spread_angle_deg": 0.0,
+      "targeting": "nearest",
+      "ultimate_def_id": 23,
+      "unlock_cost": 0,
+      "projectile_group": "heavy"
+    },
+    {
+      "bullet_count": 3,
+      "bullet_lifetime": 1.4,
+      "cooldown": 0.1,
+      "damage": 65.0,
+      "id": 4,
+      "key": "seed_gun",
+      "name": "seed_gun",
+      "on_kill_only": true,
+      "on_kill_shot_chance": 0.6,
+      "rarity": "common",
+      "spread_angle_deg": 360.0,
+      "targeting": "random",
+      "ultimate_def_id": 24,
+      "unlock_cost": 0
+    },
+    {
+      "bullet_count": 1,
+      "bullet_lifetime": 2.5,
+      "cooldown": 0.6,
+      "damage": 130.0,
+      "effects": [
+        {
+          "p1": 4.0,
+          "p2": 0.15,
+          "p3": 39.0,
+          "type": "ricochet"
+        }
+      ],
+      "id": 5,
+      "key": "ricochet_gun",
+      "name": "ricochet_gun",
+      "rarity": "rare",
+      "spread_angle_deg": 45.0,
+      "targeting": "nearest",
+      "ultimate_def_id": 25,
+      "unlock_cost": 300
+    },
+    {
+      "bullet_count": 1,
+      "bullet_lifetime": 4.0,
+      "cooldown": 8.0,
+      "damage": 180.0,
+      "effects": [
+        {
+          "type": "decoy"
+        },
+        {
+          "p1": 120.0,
+          "p2": 0.5,
+          "p3": 1.0,
+          "type": "aoe"
+        }
+      ],
+      "accepts_bullet_mods": false,
+      "id": 6,
+      "key": "decoy_gun",
+      "name": "decoy_gun",
+      "rarity": "epic",
+      "spread_angle_deg": 0.0,
+      "targeting": "reverse_dir",
+      "ultimate_def_id": 26,
+      "unlock_cost": 1500,
+      "projectile_group": "decoy"
+    },
+    {
+      "bullet_count": 5,
+      "bullet_lifetime": 1.5,
+      "cooldown": 0.5,
+      "damage": 190.0,
+      "effects": [
+        {
+          "p1": 0.4,
+          "p2": 2.5,
+          "type": "critical_hit"
+        }
+      ],
+      "id": 20,
+      "key": "short_gun_ultimate",
+      "name": "short_gun_ultimate",
+      "spread_angle_deg": 45.0,
+      "targeting": "nearest"
+    },
+    {
+      "bullet_count": 16,
+      "bullet_lifetime": 1.6,
+      "cooldown": 0.6,
+      "damage": 150.0,
+      "id": 21,
+      "key": "scatter_gun_ultimate",
+      "name": "scatter_gun_ultimate",
+      "spread_angle_deg": 360.0,
+      "targeting": "random"
+    },
+    {
+      "bullet_count": 3,
+      "bullet_lifetime": 1.8,
+      "cooldown": 0.4,
+      "damage": 180.0,
+      "effects": [
+        {
+          "p1": 9999.0,
+          "type": "pierce"
+        }
+      ],
+      "id": 22,
+      "key": "piercing_gun_ultimate",
+      "name": "piercing_gun_ultimate",
+      "spread_angle_deg": 10.0,
+      "targeting": "line_max_boss",
+      "projectile_group": "fast"
+    },
+    {
+      "bullet_count": 3,
+      "bullet_lifetime": 2.5,
+      "cooldown": 0.8,
+      "damage": 300.0,
+      "effects": [
+        {
+          "p1": 200.0,
+          "p2": 1.0,
+          "p3": 1.0,
+          "type": "aoe"
+        }
+      ],
+      "id": 23,
+      "key": "bomb_gun_ultimate",
+      "name": "bomb_gun_ultimate",
+      "spread_angle_deg": 60.0,
+      "targeting": "nearest",
+      "projectile_group": "heavy"
+    },
+    {
+      "bullet_count": 6,
+      "bullet_lifetime": 1.6,
+      "cooldown": 0.05,
+      "damage": 95.0,
+      "id": 24,
+      "key": "seed_gun_ultimate",
+      "name": "seed_gun_ultimate",
+      "on_kill_only": true,
+      "on_kill_shot_chance": 0.8,
+      "spread_angle_deg": 360.0,
+      "targeting": "random"
+    },
+    {
+      "bullet_count": 3,
+      "bullet_lifetime": 3.0,
+      "cooldown": 0.4,
+      "damage": 140.0,
+      "effects": [
+        {
+          "p1": 8.0,
+          "p2": 0.25,
+          "p3": 60.0,
+          "type": "ricochet"
+        }
+      ],
+      "id": 25,
+      "key": "ricochet_gun_ultimate",
+      "name": "ricochet_gun_ultimate",
+      "spread_angle_deg": 45.0,
+      "targeting": "nearest"
+    },
+    {
+      "bullet_count": 1,
+      "bullet_lifetime": 4.0,
+      "cooldown": 6.0,
+      "damage": 600.0,
+      "effects": [
+        {
+          "type": "decoy"
+        },
+        {
+          "p1": 220.0,
+          "p2": 1.0,
+          "p3": 1.0,
+          "type": "aoe"
+        }
+      ],
+      "accepts_bullet_mods": false,
+      "id": 26,
+      "key": "decoy_gun_ultimate",
+      "name": "decoy_gun_ultimate",
+      "spread_angle_deg": 0.0,
+      "targeting": "reverse_dir",
+      "projectile_group": "decoy"
+    },
+    {
+      "bullet_count": 1,
+      "bullet_lifetime": 1.6,
+      "cooldown": 6.0,
+      "damage": 160.0,
+      "effects": [
+        {
+          "p1": 0.01,
+          "p2": 3.0,
+          "p3": 1.0,
+          "type": "black_hole"
+        }
+      ],
+      "accepts_bullet_mods": false,
+      "id": 7,
+      "key": "blackhole_gun",
+      "name": "blackhole_gun",
+      "rarity": "epic",
+      "spread_angle_deg": 0.0,
+      "targeting": "line_max",
+      "ultimate_def_id": 27,
+      "unlock_cost": 1500,
+      "projectile_group": "heavy"
+    },
+    {
+      "bullet_count": 1,
+      "bullet_lifetime": 1.8,
+      "cooldown": 4.5,
+      "damage": 220.0,
+      "effects": [
+        {
+          "p1": 0.015,
+          "p2": 5.0,
+          "p3": 1.35,
+          "type": "black_hole"
+        }
+      ],
+      "accepts_bullet_mods": false,
+      "id": 27,
+      "key": "blackhole_gun_ultimate",
+      "name": "blackhole_gun_ultimate",
+      "spread_angle_deg": 0.0,
+      "targeting": "line_max",
+      "projectile_group": "heavy"
+    }
+  ]
+}

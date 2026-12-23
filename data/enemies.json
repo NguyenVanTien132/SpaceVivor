@@ -1,0 +1,199 @@
+{
+  "enemies": [
+    {
+      "id": "collector",
+      "hp": 96.0,
+      "color": [
+        255,
+        208,
+        75
+      ],
+      "sprite": "Collector",
+      "movement_type": "direct_seek",
+      "turn_rate": 0.3,
+      "unlock_level": 1,
+      "base_weight": 0.0,
+      "weight_decay": 1.0,
+      "spawn_cost": 1,
+      "gem_weights": [
+        100,
+        0,
+        0
+      ],
+      "balance_group": "collector"
+    },
+    {
+      "hp": 64.0,
+      "hp_scale": 0.3,
+      "id": "mimic",
+      "color": [
+        244,
+        91,
+        94
+      ],
+      "sprite": "Mimic",
+      "movement_type": "direct_seek",
+      "turn_rate": 0.25,
+      "unlock_level": 1,
+      "base_weight": 12.0,
+      "weight_decay": 0.97,
+      "spawn_cost": 1,
+      "gem_weights": [
+        75,
+        20,
+        5
+      ],
+      "balance_group": "small"
+    },
+    {
+      "hp": 160.0,
+      "id": "beta",
+      "color": [
+        238,
+        180,
+        75
+      ],
+      "sprite": "Beta",
+      "movement_type": "pursuit",
+      "turn_rate": 0.15,
+      "unlock_level": 2,
+      "base_weight": 6.0,
+      "weight_decay": 0.9,
+      "spawn_cost": 3,
+      "gem_weights": [
+        55,
+        35,
+        10
+      ],
+      "balance_group": "heavy"
+    },
+    {
+      "hp": 120.0,
+      "id": "hollow",
+      "color": [
+        83,
+        218,
+        250
+      ],
+      "sprite": "Hollow",
+      "movement_type": "state_machine",
+      "phase0_duration": 2.0,
+      "phase0_approach_speed_mult": 0.75,
+      "phase1_duration": 0.45,
+      "phase1_friction_decay": 6.0,
+      "phase1_intercept_lookahead": 0.3,
+      "phase2_duration": 0.65,
+      "turn_rate": 0.16,
+      "turn_rate_normal": 0.2,
+      "unlock_level": 4,
+      "base_weight": 4.0,
+      "weight_decay": 0.92,
+      "spawn_cost": 3,
+      "gem_weights": [
+        40,
+        40,
+        20
+      ],
+      "balance_group": "small"
+    },
+    {
+      "hp": 208.0,
+      "id": "gamma",
+      "color": [
+        176,
+        106,
+        234
+      ],
+      "sprite": "Gamma",
+      "movement_type": "offset_flanking",
+      "turn_rate": 0.2,
+      "unlock_level": 6,
+      "base_weight": 3.0,
+      "weight_decay": 0.95,
+      "spawn_cost": 4,
+      "gem_weights": [
+        15,
+        45,
+        40
+      ],
+      "fire_cooldown": 7.5,
+      "fire_cooldown_min": 2.5,
+      "fire_bullet_damage": 45.0,
+      "fire_bullet_lifetime": 2.75,
+      "fire_telegraph_time": 0.5,
+      "balance_group": "ranged"
+    },
+    {
+      "id": "carrier", "hp": 144, "color": [245, 180, 92], "sprite": "Carrier",
+      "movement_type": "direct_seek", "turn_rate": 0.22,
+      "unlock_level": 5, "base_weight": 3, "weight_decay": 0.94, "spawn_cost": 6,
+      "gem_weights": [35, 45, 20], "balance_group": "carrier",
+      "mechanic": {
+        "kind": "carrier", "throw_range": 6, "throw_speed": 1.6,
+        "windup": 0.7, "aim_lock": 0.3, "recovery": 0.8, "throw_cooldown": 3,
+        "carried_speed_multiplier": 0.79,
+        "small_rock_diameter": 0.75, "large_rock_diameter": 1.6,
+        "large_chance": 0.1, "large_chance_per_level": 0.025, "large_chance_max": 0.65
+      }
+    },
+    {
+      "id": "toxic", "hp": 112, "color": [140, 235, 72], "sprite": "Toxic",
+      "movement_type": "pursuit", "turn_rate": 0.15,
+      "unlock_level": 7, "base_weight": 3, "weight_decay": 0.94, "spawn_cost": 8,
+      "gem_weights": [30, 45, 25], "balance_group": "toxic",
+      "mechanic": {
+        "kind": "poison", "trail_width": 0.75, "trail_lifetime": 3,
+        "trail_warning": 0.25, "poison_dps": 12,
+        "poison_cd_slow_min": 0.10, "poison_cd_slow_max": 0.30, "poison_cd_slow_seconds": 1.0,
+        "scale_end_level": 30
+      }
+    },
+    {
+      "id": "bomber", "hp": 64, "hp_scale": 0.4, "color": [255, 105, 66], "sprite": "Bomber",
+      "movement_type": "direct_seek", "turn_rate": 0.25,
+      "unlock_level": 3, "base_weight": 4, "weight_decay": 0.94, "spawn_cost": 4,
+      "gem_weights": [65, 30, 5], "balance_group": "bomber",
+      "mechanic": {
+        "kind": "bomber", "windup": 0.4, "fuse": 0.12, "blast_radius": 2, "blast_damage": 60,
+        "lunge_range": 4, "lunge_speed": 2.0, "lunge_duration": 0.55, "mine_range": 7,
+        "death_fuse": 0.15, "death_radius_mult": 0.6, "death_damage_mult": 0.6
+      }
+    },
+    {
+      "id": "sonic", "hp": 96, "hp_scale": 0.5, "color": [255, 90, 200], "sprite": "Sonic",
+      "movement_type": "direct_seek", "turn_rate": 0.2,
+      "unlock_level": 10, "base_weight": 1, "weight_decay": 0.96, "spawn_cost": 8,
+      "gem_weights": [20, 45, 35], "balance_group": "sonic",
+      "mechanic": {
+        "kind": "sonic", "sonic_shots": 3, "sonic_cooldowns": [1.0, 2.5, 4.0],
+        "sonic_half_angle": 16, "sonic_speed": 1.5,
+        "sonic_lifetime_min": 2.0, "sonic_lifetime_max": 3.2,
+        "sonic_slow_min": 0.2, "sonic_slow_max": 0.4, "sonic_falloff": 0.5, "sonic_slow_seconds": 1.5,
+        "sonic_edge_inset": 0.1, "sonic_max_active": 2, "sonic_max_active_late": 3, "sonic_wave_cap": 3,
+        "scale_end_level": 30
+      }
+    },
+    {
+      "hp": 0.0,
+      "id": "boss",
+      "color": [
+        236,
+        83,
+        81
+      ],
+      "sprite": "Boss",
+      "movement_type": "pursuit",
+      "turn_rate": 0.45,
+      "unlock_level": 1,
+      "base_weight": 0.0,
+      "weight_decay": 1.0,
+      "spawn_cost": 0,
+      "gem_weights": [
+        0,
+        20,
+        80
+      ],
+      "balance_group": "boss"
+    }
+  ]
+}

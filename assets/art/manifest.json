@@ -1,0 +1,3741 @@
+{
+  "family": "spacevivor-art",
+  "sprites": [
+    {
+      "id": "vanguard",
+      "prepared": "assets/art/player/vanguard.png",
+      "semantics": {
+        "role": "player_hull",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            15,
+            28.2
+          ],
+          [
+            23,
+            28.2
+          ]
+        ],
+        "inspection_note": "flame roots from pixelfx-topdown ships/*.js flame() calls; converted from the old frame half-edge sockets without re-measuring"
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 12,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          38,
+          38
+        ]
+      }
+    },
+    {
+      "id": "mimic_01",
+      "prepared": "assets/art/enemies/mimic/mimic_01.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "mimic",
+        "variant_id": "mimic_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            20,
+            32
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff572b",
+      "anim": {
+        "frames": 4,
+        "fps": 10,
+        "loop": true,
+        "columns": 4,
+        "frame_size": [
+          40,
+          40
+        ]
+      }
+    },
+    {
+      "id": "mimic_02",
+      "prepared": "assets/art/enemies/mimic/mimic_02.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "mimic",
+        "variant_id": "mimic_02",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            20,
+            32
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff6620",
+      "anim": {
+        "frames": 4,
+        "fps": 10,
+        "loop": true,
+        "columns": 4,
+        "frame_size": [
+          40,
+          40
+        ]
+      }
+    },
+    {
+      "id": "mimic_03",
+      "prepared": "assets/art/enemies/mimic/mimic_03.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "mimic",
+        "variant_id": "mimic_03",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            20,
+            32
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff5b3c",
+      "anim": {
+        "frames": 4,
+        "fps": 10,
+        "loop": true,
+        "columns": 4,
+        "frame_size": [
+          40,
+          40
+        ]
+      }
+    },
+    {
+      "id": "health_pickup",
+      "prepared": "assets/art/pickups/health_pickup.png",
+      "semantics": {
+        "role": "health_pickup",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 8,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "xp_shard",
+      "prepared": "assets/art/pickups/xp_shard.png",
+      "semantics": {
+        "role": "experience_pickup",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 10,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "engine_plume",
+      "prepared": "assets/art/vfx/engine/engine_plume.png",
+      "semantics": {
+        "role": "neutral_engine_effect",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 8,
+        "fps": 20,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          64,
+          28
+        ]
+      }
+    },
+    {
+      "id": "lancer",
+      "prepared": "assets/art/player/lancer.png",
+      "semantics": {
+        "role": "player_hull",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            21,
+            30.8
+          ]
+        ],
+        "inspection_note": "flame roots from pixelfx-topdown ships/*.js flame() calls; converted from the old frame half-edge sockets without re-measuring"
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 12,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          42,
+          42
+        ]
+      }
+    },
+    {
+      "id": "demolisher",
+      "prepared": "assets/art/player/demolisher.png",
+      "semantics": {
+        "role": "player_hull",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            15.8,
+            31.4
+          ],
+          [
+            26.2,
+            31.4
+          ]
+        ],
+        "inspection_note": "flame roots from pixelfx-topdown ships/*.js flame() calls; converted from the old frame half-edge sockets without re-measuring"
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 12,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          42,
+          42
+        ]
+      }
+    },
+    {
+      "id": "beta_01",
+      "prepared": "assets/art/enemies/beta/beta_01.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "beta",
+        "variant_id": "beta_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            16.5,
+            35
+          ],
+          [
+            27.5,
+            35
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff4c24",
+      "anim": {
+        "frames": 5,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          44,
+          44
+        ]
+      }
+    },
+    {
+      "id": "gamma_01",
+      "prepared": "assets/art/enemies/gamma/gamma_01.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "gamma",
+        "variant_id": "gamma_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            22.5,
+            43
+          ],
+          [
+            29.5,
+            43
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff54c2",
+      "anim": {
+        "frames": 5,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          52,
+          52
+        ]
+      }
+    },
+    {
+      "id": "hollow_01",
+      "prepared": "assets/art/enemies/hollow/hollow_01.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "hollow",
+        "variant_id": "hollow_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            17,
+            30
+          ],
+          [
+            23,
+            30
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#bc55ff",
+      "anim": {
+        "frames": 6,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          40,
+          40
+        ]
+      }
+    },
+    {
+      "id": "collector_01",
+      "prepared": "assets/art/enemies/collector/collector_01.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "collector",
+        "variant_id": "collector_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            20,
+            31
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#af4bff",
+      "anim": {
+        "frames": 5,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          40,
+          40
+        ]
+      }
+    },
+    {
+      "id": "carrier_01",
+      "prepared": "assets/art/enemies/carrier/carrier_01.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "carrier",
+        "variant_id": "carrier_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            23.5,
+            43
+          ],
+          [
+            36.5,
+            43
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump; x follows the flame body (rows 43-47) because the top row is a single rim texel on the outer edge; the flames stay put in all four clips"
+      },
+      "trail_color": "#ff6825",
+      "anim": {
+        "frames": 24,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          60,
+          60
+        ]
+      },
+      "clips": {
+        "idle": {
+          "from": 0,
+          "to": 5,
+          "fps": 8,
+          "loop": true
+        },
+        "grab": {
+          "from": 6,
+          "to": 11,
+          "fps": 12,
+          "loop": true
+        },
+        "carry": {
+          "from": 12,
+          "to": 17,
+          "fps": 8,
+          "loop": true
+        },
+        "windup": {
+          "from": 18,
+          "to": 23,
+          "fps": 8,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "toxic_01",
+      "prepared": "assets/art/enemies/toxic/toxic_01.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "toxic",
+        "variant_id": "toxic_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            20,
+            39
+          ],
+          [
+            28,
+            39
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#81ff5a",
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "id": "bomber_01",
+      "prepared": "assets/art/enemies/bomber/bomber_01.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "bomber",
+        "variant_id": "bomber_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            18,
+            27
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump; the flame stays put in the charge clip"
+      },
+      "trail_color": "#ff7157",
+      "anim": {
+        "frames": 12,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          36,
+          36
+        ]
+      },
+      "clips": {
+        "idle": {
+          "from": 0,
+          "to": 5,
+          "fps": 10,
+          "loop": true
+        },
+        "charge": {
+          "from": 6,
+          "to": 11,
+          "fps": 12,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "magnet_pickup",
+      "prepared": "assets/art/pickups/magnet_pickup.png",
+      "semantics": {
+        "role": "magnet_pickup",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 8,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "collector_02",
+      "prepared": "assets/art/enemies/collector/collector_02.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "collector",
+        "variant_id": "collector_02",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            20,
+            31
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#c159ff",
+      "anim": {
+        "frames": 5,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          40,
+          40
+        ]
+      }
+    },
+    {
+      "id": "carrier_02",
+      "prepared": "assets/art/enemies/carrier/carrier_02.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "carrier",
+        "variant_id": "carrier_02",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            23.5,
+            43
+          ],
+          [
+            36.5,
+            43
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump; x follows the flame body (rows 43-47) because the top row is a single rim texel on the outer edge; the flames stay put in all four clips"
+      },
+      "trail_color": "#ff6325",
+      "anim": {
+        "frames": 24,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          60,
+          60
+        ]
+      },
+      "clips": {
+        "idle": {
+          "from": 0,
+          "to": 5,
+          "fps": 8,
+          "loop": true
+        },
+        "grab": {
+          "from": 6,
+          "to": 11,
+          "fps": 12,
+          "loop": true
+        },
+        "carry": {
+          "from": 12,
+          "to": 17,
+          "fps": 8,
+          "loop": true
+        },
+        "windup": {
+          "from": 18,
+          "to": 23,
+          "fps": 8,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "toxic_02",
+      "prepared": "assets/art/enemies/toxic/toxic_02.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "toxic",
+        "variant_id": "toxic_02",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            20,
+            39
+          ],
+          [
+            28,
+            39
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#66ff85",
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "id": "bomber_02",
+      "prepared": "assets/art/enemies/bomber/bomber_02.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "bomber",
+        "variant_id": "bomber_02",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            18,
+            27
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump; the flame stays put in the charge clip"
+      },
+      "trail_color": "#ff553d",
+      "anim": {
+        "frames": 12,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          36,
+          36
+        ]
+      },
+      "clips": {
+        "idle": {
+          "from": 0,
+          "to": 5,
+          "fps": 10,
+          "loop": true
+        },
+        "charge": {
+          "from": 6,
+          "to": 11,
+          "fps": 12,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "beta_02",
+      "prepared": "assets/art/enemies/beta/beta_02.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "beta",
+        "variant_id": "beta_02",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            16.5,
+            35
+          ],
+          [
+            27.5,
+            35
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ffbd31",
+      "anim": {
+        "frames": 5,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          44,
+          44
+        ]
+      }
+    },
+    {
+      "id": "gamma_02",
+      "prepared": "assets/art/enemies/gamma/gamma_02.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "gamma",
+        "variant_id": "gamma_02",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            22.5,
+            43
+          ],
+          [
+            29.5,
+            43
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#c55cff",
+      "anim": {
+        "frames": 5,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          52,
+          52
+        ]
+      }
+    },
+    {
+      "id": "hollow_02",
+      "prepared": "assets/art/enemies/hollow/hollow_02.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "hollow",
+        "variant_id": "hollow_02",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            16.5,
+            30
+          ],
+          [
+            23.5,
+            30
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff354d",
+      "anim": {
+        "frames": 6,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          40,
+          40
+        ]
+      }
+    },
+    {
+      "id": "poison_smoke",
+      "prepared": "assets/art/hazards/poison/poison_smoke.png",
+      "semantics": {
+        "role": "toxic_hazard_texture",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "black_hole_core",
+      "prepared": "assets/art/hazards/black_hole/black_hole_core.png",
+      "semantics": {
+        "role": "black_hole_hazard_core",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 163,
+        "fps": 16,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          192,
+          192
+        ]
+      },
+      "clips": {
+        "grow": {
+          "from": 0,
+          "to": 11,
+          "fps": 16,
+          "loop": false
+        },
+        "loop": {
+          "from": 12,
+          "to": 35,
+          "fps": 16,
+          "loop": true
+        },
+        "warn": {
+          "from": 36,
+          "to": 51,
+          "fps": 16,
+          "loop": true
+        },
+        "blast": {
+          "from": 52,
+          "to": 86,
+          "fps": 18,
+          "loop": false
+        },
+        "open": {
+          "from": 87,
+          "to": 98,
+          "fps": 16,
+          "loop": false
+        },
+        "t0": {
+          "from": 99,
+          "to": 114,
+          "fps": 16,
+          "loop": true
+        },
+        "t1": {
+          "from": 115,
+          "to": 130,
+          "fps": 16,
+          "loop": true
+        },
+        "t2": {
+          "from": 131,
+          "to": 146,
+          "fps": 16,
+          "loop": true
+        },
+        "t3": {
+          "from": 147,
+          "to": 162,
+          "fps": 16,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "proximity_mine",
+      "prepared": "assets/art/deployables/proximity_mine.png",
+      "semantics": {
+        "role": "proximity_mine_hazard",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 11,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          36,
+          36
+        ]
+      },
+      "clips": {
+        "idle": {
+          "from": 0,
+          "to": 4,
+          "fps": 8,
+          "loop": true
+        },
+        "warn": {
+          "from": 5,
+          "to": 10,
+          "fps": 16,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "decoy_beacon",
+      "prepared": "assets/art/deployables/decoy_beacon.png",
+      "semantics": {
+        "role": "stationary_decoy_beacon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 8,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          40,
+          40
+        ]
+      }
+    },
+    {
+      "id": "upgrade_rage_core",
+      "prepared": "assets/art/ui/upgrades/upgrade_rage_core.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "upgrade",
+        "ui_index": 0
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "upgrade_weapon_synergy",
+      "prepared": "assets/art/ui/upgrades/upgrade_weapon_synergy.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "upgrade",
+        "ui_index": 1
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "upgrade_xp_amplifier",
+      "prepared": "assets/art/ui/upgrades/upgrade_xp_amplifier.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "upgrade",
+        "ui_index": 2
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "upgrade_med_drop",
+      "prepared": "assets/art/ui/upgrades/upgrade_med_drop.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "upgrade",
+        "ui_index": 3
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "upgrade_dash_cdr",
+      "prepared": "assets/art/ui/upgrades/upgrade_dash_cdr.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "upgrade",
+        "ui_index": 4
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "upgrade_dash_duration",
+      "prepared": "assets/art/ui/upgrades/upgrade_dash_duration.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "upgrade",
+        "ui_index": 5
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "upgrade_compact_hull",
+      "prepared": "assets/art/ui/upgrades/upgrade_compact_hull.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "upgrade",
+        "ui_index": 6
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "upgrade_all_dmg",
+      "prepared": "assets/art/ui/upgrades/upgrade_all_dmg.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "upgrade",
+        "ui_index": 7
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "upgrade_all_cdr",
+      "prepared": "assets/art/ui/upgrades/upgrade_all_cdr.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "upgrade",
+        "ui_index": 8
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "upgrade_revive",
+      "prepared": "assets/art/ui/upgrades/upgrade_revive.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "upgrade",
+        "ui_index": 9
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "branch_magnet_radius",
+      "prepared": "assets/art/ui/branches/branch_magnet_radius.png",
+      "semantics": {
+        "role": "ui_branch_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "branch",
+        "ui_index": 2
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "branch_ec_bonus",
+      "prepared": "assets/art/ui/branches/branch_ec_bonus.png",
+      "semantics": {
+        "role": "ui_branch_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "branch",
+        "ui_index": 3
+      }
+    },
+    {
+      "id": "branch_max_hp",
+      "prepared": "assets/art/ui/branches/branch_max_hp.png",
+      "semantics": {
+        "role": "ui_branch_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "branch",
+        "ui_index": 4
+      }
+    },
+    {
+      "id": "branch_move_speed",
+      "prepared": "assets/art/ui/branches/branch_move_speed.png",
+      "semantics": {
+        "role": "ui_branch_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "branch",
+        "ui_index": 5
+      }
+    },
+    {
+      "id": "branch_crit_chance",
+      "prepared": "assets/art/ui/branches/branch_crit_chance.png",
+      "semantics": {
+        "role": "ui_branch_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "branch",
+        "ui_index": 6
+      }
+    },
+    {
+      "id": "branch_crit_damage",
+      "prepared": "assets/art/ui/branches/branch_crit_damage.png",
+      "semantics": {
+        "role": "ui_branch_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "branch",
+        "ui_index": 7
+      }
+    },
+    {
+      "id": "weapon_short_gun",
+      "prepared": "assets/art/ui/weapons/weapon_short_gun.png",
+      "semantics": {
+        "role": "ui_weapon_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "weapon",
+        "ui_index": 0,
+        "weapon_id": 0,
+        "ultimate_weapon_id": 20,
+        "ultimate_slots_reuse_icon_asset": true
+      }
+    },
+    {
+      "id": "weapon_scatter_gun",
+      "prepared": "assets/art/ui/weapons/weapon_scatter_gun.png",
+      "semantics": {
+        "role": "ui_weapon_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "weapon",
+        "ui_index": 1,
+        "weapon_id": 1,
+        "ultimate_weapon_id": 21,
+        "ultimate_slots_reuse_icon_asset": true
+      }
+    },
+    {
+      "id": "weapon_piercing_gun",
+      "prepared": "assets/art/ui/weapons/weapon_piercing_gun.png",
+      "semantics": {
+        "role": "ui_weapon_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "weapon",
+        "ui_index": 2,
+        "weapon_id": 2,
+        "ultimate_weapon_id": 22,
+        "ultimate_slots_reuse_icon_asset": true
+      }
+    },
+    {
+      "id": "weapon_bomb_gun",
+      "prepared": "assets/art/ui/weapons/weapon_bomb_gun.png",
+      "semantics": {
+        "role": "ui_weapon_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "weapon",
+        "ui_index": 3,
+        "weapon_id": 3,
+        "ultimate_weapon_id": 23,
+        "ultimate_slots_reuse_icon_asset": true
+      }
+    },
+    {
+      "id": "weapon_seed_gun",
+      "prepared": "assets/art/ui/weapons/weapon_seed_gun.png",
+      "semantics": {
+        "role": "ui_weapon_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "weapon",
+        "ui_index": 4,
+        "weapon_id": 4,
+        "ultimate_weapon_id": 24,
+        "ultimate_slots_reuse_icon_asset": true
+      }
+    },
+    {
+      "id": "weapon_ricochet_gun",
+      "prepared": "assets/art/ui/weapons/weapon_ricochet_gun.png",
+      "semantics": {
+        "role": "ui_weapon_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "weapon",
+        "ui_index": 5,
+        "weapon_id": 5,
+        "ultimate_weapon_id": 25,
+        "ultimate_slots_reuse_icon_asset": true
+      }
+    },
+    {
+      "id": "weapon_decoy_gun",
+      "prepared": "assets/art/ui/weapons/weapon_decoy_gun.png",
+      "semantics": {
+        "role": "ui_weapon_icon",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false,
+        "ui_collection": "weapon",
+        "ui_index": 6,
+        "weapon_id": 6,
+        "ultimate_weapon_id": 26,
+        "ultimate_slots_reuse_icon_asset": true
+      }
+    },
+    {
+      "id": "short_gun_normal",
+      "prepared": "assets/art/projectiles/player/short_gun_normal.png",
+      "semantics": {
+        "role": "friendly_projectile",
+        "variant_family": "short_gun",
+        "variant_id": "normal",
+        "visual_variation_only": false,
+        "weapon_id": 0,
+        "weapon_key": "short_gun",
+        "projectile_stage": "normal",
+        "semantic_pair": "short_gun:normal",
+        "projectile_family": "short_gun"
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "short_gun_ultimate",
+      "prepared": "assets/art/projectiles/player/short_gun_ultimate.png",
+      "semantics": {
+        "role": "friendly_projectile",
+        "variant_family": "short_gun_ultimate",
+        "variant_id": "ultimate",
+        "visual_variation_only": false,
+        "weapon_id": 20,
+        "weapon_key": "short_gun_ultimate",
+        "projectile_stage": "ultimate",
+        "semantic_pair": "short_gun_ultimate:ultimate",
+        "projectile_family": "short_gun_ultimate"
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "scatter_gun_normal",
+      "prepared": "assets/art/projectiles/player/scatter_gun_normal.png",
+      "semantics": {
+        "role": "friendly_projectile",
+        "variant_family": "scatter_gun",
+        "variant_id": "normal",
+        "visual_variation_only": false,
+        "weapon_id": 1,
+        "weapon_key": "scatter_gun",
+        "projectile_stage": "normal",
+        "semantic_pair": "scatter_gun:normal",
+        "projectile_family": "scatter_gun"
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "scatter_gun_ultimate",
+      "prepared": "assets/art/projectiles/player/scatter_gun_ultimate.png",
+      "semantics": {
+        "role": "friendly_projectile",
+        "variant_family": "scatter_gun_ultimate",
+        "variant_id": "ultimate",
+        "visual_variation_only": false,
+        "weapon_id": 21,
+        "weapon_key": "scatter_gun_ultimate",
+        "projectile_stage": "ultimate",
+        "semantic_pair": "scatter_gun_ultimate:ultimate",
+        "projectile_family": "scatter_gun_ultimate"
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "piercing_gun_normal",
+      "prepared": "assets/art/projectiles/player/piercing_gun_normal.png",
+      "semantics": {
+        "role": "friendly_projectile",
+        "variant_family": "piercing_gun",
+        "variant_id": "normal",
+        "visual_variation_only": false,
+        "weapon_id": 2,
+        "weapon_key": "piercing_gun",
+        "projectile_stage": "normal",
+        "semantic_pair": "piercing_gun:normal",
+        "projectile_family": "piercing_gun"
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "piercing_gun_ultimate",
+      "prepared": "assets/art/projectiles/player/piercing_gun_ultimate.png",
+      "semantics": {
+        "role": "friendly_projectile",
+        "variant_family": "piercing_gun_ultimate",
+        "variant_id": "ultimate",
+        "visual_variation_only": false,
+        "weapon_id": 22,
+        "weapon_key": "piercing_gun_ultimate",
+        "projectile_stage": "ultimate",
+        "semantic_pair": "piercing_gun_ultimate:ultimate",
+        "projectile_family": "piercing_gun_ultimate"
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "bomb_gun_normal",
+      "prepared": "assets/art/projectiles/player/bomb_gun_normal.png",
+      "semantics": {
+        "role": "friendly_projectile",
+        "variant_family": "bomb_gun",
+        "variant_id": "normal",
+        "visual_variation_only": false,
+        "weapon_id": 3,
+        "weapon_key": "bomb_gun",
+        "projectile_stage": "normal",
+        "semantic_pair": "bomb_gun:normal",
+        "projectile_family": "bomb_gun"
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "bomb_gun_ultimate",
+      "prepared": "assets/art/projectiles/player/bomb_gun_ultimate.png",
+      "semantics": {
+        "role": "friendly_projectile",
+        "variant_family": "bomb_gun_ultimate",
+        "variant_id": "ultimate",
+        "visual_variation_only": false,
+        "weapon_id": 23,
+        "weapon_key": "bomb_gun_ultimate",
+        "projectile_stage": "ultimate",
+        "semantic_pair": "bomb_gun_ultimate:ultimate",
+        "projectile_family": "bomb_gun_ultimate"
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "seed_gun_normal",
+      "prepared": "assets/art/projectiles/player/seed_gun_normal.png",
+      "semantics": {
+        "role": "friendly_projectile",
+        "variant_family": "seed_gun",
+        "variant_id": "normal",
+        "visual_variation_only": false,
+        "weapon_id": 4,
+        "weapon_key": "seed_gun",
+        "projectile_stage": "normal",
+        "semantic_pair": "seed_gun:normal",
+        "projectile_family": "seed_gun"
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "seed_gun_ultimate",
+      "prepared": "assets/art/projectiles/player/seed_gun_ultimate.png",
+      "semantics": {
+        "role": "friendly_projectile",
+        "variant_family": "seed_gun_ultimate",
+        "variant_id": "ultimate",
+        "visual_variation_only": false,
+        "weapon_id": 24,
+        "weapon_key": "seed_gun_ultimate",
+        "projectile_stage": "ultimate",
+        "semantic_pair": "seed_gun_ultimate:ultimate",
+        "projectile_family": "seed_gun_ultimate"
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "ricochet_gun_normal",
+      "prepared": "assets/art/projectiles/player/ricochet_gun_normal.png",
+      "semantics": {
+        "role": "friendly_projectile",
+        "variant_family": "ricochet_gun",
+        "variant_id": "normal",
+        "visual_variation_only": false,
+        "weapon_id": 5,
+        "weapon_key": "ricochet_gun",
+        "projectile_stage": "normal",
+        "semantic_pair": "ricochet_gun:normal",
+        "projectile_family": "ricochet_gun"
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "ricochet_gun_ultimate",
+      "prepared": "assets/art/projectiles/player/ricochet_gun_ultimate.png",
+      "semantics": {
+        "role": "friendly_projectile",
+        "variant_family": "ricochet_gun_ultimate",
+        "variant_id": "ultimate",
+        "visual_variation_only": false,
+        "weapon_id": 25,
+        "weapon_key": "ricochet_gun_ultimate",
+        "projectile_stage": "ultimate",
+        "semantic_pair": "ricochet_gun_ultimate:ultimate",
+        "projectile_family": "ricochet_gun_ultimate"
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "enemy_projectile",
+      "prepared": "assets/art/projectiles/enemy/enemy_projectile.png",
+      "semantics": {
+        "role": "hostile_projectile",
+        "variant_family": "enemy_projectile",
+        "variant_id": "hostile",
+        "visual_variation_only": false,
+        "weapon_id": null,
+        "weapon_key": "enemy_projectile",
+        "projectile_stage": "hostile",
+        "semantic_pair": null,
+        "projectile_family": "enemy_projectile"
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 12,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          28,
+          28
+        ]
+      }
+    },
+    {
+      "id": "upgrade_twin_volley",
+      "prepared": "assets/art/ui/upgrades/upgrade_twin_volley.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "ui_collection": "upgrade",
+        "ui_index": 10
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "upgrade_piercing_rounds",
+      "prepared": "assets/art/ui/upgrades/upgrade_piercing_rounds.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "ui_collection": "upgrade",
+        "ui_index": 11
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "upgrade_blast_rounds",
+      "prepared": "assets/art/ui/upgrades/upgrade_blast_rounds.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "ui_collection": "upgrade",
+        "ui_index": 12
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "upgrade_point_blank",
+      "prepared": "assets/art/ui/upgrades/upgrade_point_blank.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "ui_collection": "upgrade",
+        "ui_index": 13
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "upgrade_frost_rounds",
+      "prepared": "assets/art/ui/upgrades/upgrade_frost_rounds.png",
+      "semantics": {
+        "role": "ui_upgrade_icon",
+        "ui_collection": "upgrade",
+        "ui_index": 14
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "blackhole_gun_normal",
+      "prepared": "assets/art/projectiles/player/blackhole_gun_normal.png",
+      "semantics": {
+        "role": "friendly_projectile",
+        "weapon_id": 7,
+        "variant_family": "blackhole_gun",
+        "variant_id": "normal",
+        "visual_variation_only": false,
+        "weapon_key": "blackhole_gun",
+        "projectile_family": "blackhole_gun",
+        "projectile_stage": "normal",
+        "semantic_pair": "blackhole_gun:normal"
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "blackhole_gun_ultimate",
+      "prepared": "assets/art/projectiles/player/blackhole_gun_ultimate.png",
+      "semantics": {
+        "role": "friendly_projectile",
+        "weapon_id": 27,
+        "variant_family": "blackhole_gun_ultimate",
+        "variant_id": "ultimate",
+        "visual_variation_only": false,
+        "weapon_key": "blackhole_gun_ultimate",
+        "projectile_family": "blackhole_gun_ultimate",
+        "projectile_stage": "ultimate",
+        "semantic_pair": "blackhole_gun_ultimate:ultimate"
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "weapon_blackhole_gun",
+      "prepared": "assets/art/ui/weapons/weapon_blackhole_gun.png",
+      "semantics": {
+        "role": "ui_weapon_icon",
+        "weapon_id": 7,
+        "ui_collection": "weapon",
+        "ui_index": 7,
+        "ultimate_weapon_id": 27,
+        "ultimate_slots_reuse_icon_asset": true
+      }
+    },
+    {
+      "id": "xp_shard_t2",
+      "prepared": "assets/art/pickups/xp_shard_t2.png",
+      "semantics": {
+        "role": "experience_pickup",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 10,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "xp_shard_t3",
+      "prepared": "assets/art/pickups/xp_shard_t3.png",
+      "semantics": {
+        "role": "experience_pickup",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 10,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "enemy_projectile_magenta",
+      "prepared": "assets/art/projectiles/enemy/enemy_projectile_magenta.png",
+      "semantics": {
+        "role": "hostile_projectile_color",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 12,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          28,
+          28
+        ]
+      }
+    },
+    {
+      "id": "enemy_projectile_violet",
+      "prepared": "assets/art/projectiles/enemy/enemy_projectile_violet.png",
+      "semantics": {
+        "role": "hostile_projectile_color",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 12,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          28,
+          28
+        ]
+      }
+    },
+    {
+      "id": "sonic_01",
+      "prepared": "assets/art/enemies/sonic/sonic_01.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "sonic",
+        "variant_id": "sonic_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            18,
+            24
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#c65eff",
+      "anim": {
+        "frames": 6,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "sonic_02",
+      "prepared": "assets/art/enemies/sonic/sonic_02.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "sonic",
+        "variant_id": "sonic_02",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            18,
+            24
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#2e72ff",
+      "anim": {
+        "frames": 6,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "enemy_bomb",
+      "prepared": "assets/art/projectiles/enemy/enemy_bomb.png",
+      "semantics": {
+        "role": "hostile_projectile_color",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 4,
+        "fps": 8,
+        "loop": true,
+        "columns": 4,
+        "frame_size": [
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "id": "black_hole_core_friendly",
+      "prepared": "assets/art/projectiles/player/blackhole/black_hole_core_friendly.png",
+      "semantics": {
+        "role": "black_hole_hazard_core",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 87,
+        "fps": 16,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          192,
+          192
+        ]
+      },
+      "clips": {
+        "grow": {
+          "from": 0,
+          "to": 11,
+          "fps": 16,
+          "loop": false
+        },
+        "loop": {
+          "from": 12,
+          "to": 35,
+          "fps": 16,
+          "loop": true
+        },
+        "warn": {
+          "from": 36,
+          "to": 51,
+          "fps": 16,
+          "loop": true
+        },
+        "blast": {
+          "from": 52,
+          "to": 86,
+          "fps": 18,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "sonic_fx",
+      "prepared": "assets/art/enemies/sonic/sonic_fx.png",
+      "semantics": {
+        "role": "black_hole_hazard_core",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 12,
+        "fps": 12,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          48,
+          48
+        ]
+      },
+      "clips": {
+        "charge": {
+          "from": 0,
+          "to": 5,
+          "fps": 12,
+          "loop": true
+        },
+        "fire": {
+          "from": 6,
+          "to": 11,
+          "fps": 20,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "vfx_enemy_shatter_rust",
+      "prepared": "assets/art/vfx/enemy_shatter/vfx_enemy_shatter_rust.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 20,
+        "loop": false,
+        "columns": 5,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "vfx_enemy_shatter_steel",
+      "prepared": "assets/art/vfx/enemy_shatter/vfx_enemy_shatter_steel.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 20,
+        "loop": false,
+        "columns": 5,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "vfx_enemy_shatter_toxic",
+      "prepared": "assets/art/vfx/enemy_shatter/vfx_enemy_shatter_toxic.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 20,
+        "loop": false,
+        "columns": 5,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "vfx_enemy_shatter_violet",
+      "prepared": "assets/art/vfx/enemy_shatter/vfx_enemy_shatter_violet.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 20,
+        "loop": false,
+        "columns": 5,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "vfx_blast_small",
+      "prepared": "assets/art/vfx/blast/vfx_blast_small.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 8,
+        "fps": 18,
+        "loop": false,
+        "columns": 5,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "vfx_blast_medium",
+      "prepared": "assets/art/vfx/blast/vfx_blast_medium.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 9,
+        "fps": 18,
+        "loop": false,
+        "columns": 5,
+        "frame_size": [
+          72,
+          72
+        ]
+      }
+    },
+    {
+      "id": "vfx_blast_boss",
+      "prepared": "assets/art/vfx/blast/vfx_blast_boss.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 12,
+        "fps": 18,
+        "loop": false,
+        "columns": 5,
+        "frame_size": [
+          192,
+          192
+        ]
+      }
+    },
+    {
+      "id": "vfx_gem_absorb_teal",
+      "prepared": "assets/art/vfx/gem_absorb/vfx_gem_absorb_teal.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 5,
+        "fps": 20,
+        "loop": false,
+        "columns": 5,
+        "frame_size": [
+          18,
+          18
+        ]
+      }
+    },
+    {
+      "id": "vfx_pickup_glow_ion",
+      "prepared": "assets/art/vfx/pickup_glow/vfx_pickup_glow_ion.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 8,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "id": "vfx_gem_absorb_heal",
+      "prepared": "assets/art/vfx/gem_absorb/vfx_gem_absorb_heal.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 5,
+        "fps": 20,
+        "loop": false,
+        "columns": 5,
+        "frame_size": [
+          18,
+          18
+        ]
+      }
+    },
+    {
+      "id": "vfx_pickup_glow_heal",
+      "prepared": "assets/art/vfx/pickup_glow/vfx_pickup_glow_heal.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 8,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "id": "vfx_gem_absorb_gold",
+      "prepared": "assets/art/vfx/gem_absorb/vfx_gem_absorb_gold.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 5,
+        "fps": 20,
+        "loop": false,
+        "columns": 5,
+        "frame_size": [
+          18,
+          18
+        ]
+      }
+    },
+    {
+      "id": "vfx_pickup_glow_gold",
+      "prepared": "assets/art/vfx/pickup_glow/vfx_pickup_glow_gold.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 8,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "id": "vfx_aura_overclock",
+      "prepared": "assets/art/vfx/aura/vfx_aura_overclock.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 7,
+        "fps": 12,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          56,
+          56
+        ]
+      }
+    },
+    {
+      "id": "vfx_aura_freeze",
+      "prepared": "assets/art/vfx/aura/vfx_aura_freeze.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 8,
+        "fps": 10,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          56,
+          56
+        ]
+      }
+    },
+    {
+      "id": "vfx_aura_dash",
+      "prepared": "assets/art/vfx/aura/vfx_aura_dash.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 15,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "id": "vfx_edge_arrow_boss",
+      "prepared": "assets/art/hud/edge_arrows/vfx_edge_arrow_boss.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      }
+    },
+    {
+      "id": "vfx_edge_arrow_gold",
+      "prepared": "assets/art/hud/edge_arrows/vfx_edge_arrow_gold.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      }
+    },
+    {
+      "id": "vfx_edge_arrow_heal",
+      "prepared": "assets/art/hud/edge_arrows/vfx_edge_arrow_heal.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      }
+    },
+    {
+      "id": "vfx_edge_arrow_ion",
+      "prepared": "assets/art/hud/edge_arrows/vfx_edge_arrow_ion.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      }
+    },
+    {
+      "id": "vfx_edge_arrow_collector",
+      "prepared": "assets/art/hud/edge_arrows/vfx_edge_arrow_collector.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      }
+    },
+    {
+      "id": "vfx_asteroid_break_grey",
+      "prepared": "assets/art/vfx/asteroid_break/vfx_asteroid_break_grey.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 7,
+        "fps": 16,
+        "loop": false,
+        "columns": 5,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "vfx_asteroid_break_rust",
+      "prepared": "assets/art/vfx/asteroid_break/vfx_asteroid_break_rust.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 7,
+        "fps": 16,
+        "loop": false,
+        "columns": 5,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "vfx_asteroid_break_ice",
+      "prepared": "assets/art/vfx/asteroid_break/vfx_asteroid_break_ice.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 7,
+        "fps": 16,
+        "loop": false,
+        "columns": 5,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "vfx_glyph_kill",
+      "prepared": "assets/art/hud/glyphs/vfx_glyph_kill.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      }
+    },
+    {
+      "id": "vfx_glyph_ec",
+      "prepared": "assets/art/hud/glyphs/vfx_glyph_ec.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      }
+    },
+    {
+      "id": "vfx_glyph_pause",
+      "prepared": "assets/art/hud/glyphs/vfx_glyph_pause.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      }
+    },
+    {
+      "id": "vfx_glyph_dash",
+      "prepared": "assets/art/hud/glyphs/vfx_glyph_dash.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      }
+    },
+    {
+      "id": "vfx_glyph_overclock",
+      "prepared": "assets/art/hud/glyphs/vfx_glyph_overclock.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      }
+    },
+    {
+      "id": "vfx_glyph_freeze",
+      "prepared": "assets/art/hud/glyphs/vfx_glyph_freeze.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      }
+    },
+    {
+      "id": "vfx_glyph_suppression",
+      "prepared": "assets/art/hud/glyphs/vfx_glyph_suppression.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      }
+    },
+    {
+      "id": "vfx_vignette",
+      "prepared": "assets/art/vfx/screen/vfx_vignette.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      }
+    },
+    {
+      "id": "asteroid_s_iron_lump",
+      "prepared": "assets/art/hazards/asteroids/asteroid_s_iron_lump.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_s_iron_lump",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "asteroid_s_iron_shard",
+      "prepared": "assets/art/hazards/asteroids/asteroid_s_iron_shard.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_s_iron_shard",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "asteroid_s_rust_lump",
+      "prepared": "assets/art/hazards/asteroids/asteroid_s_rust_lump.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_s_rust_lump",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "asteroid_s_rust_shard",
+      "prepared": "assets/art/hazards/asteroids/asteroid_s_rust_shard.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_s_rust_shard",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "asteroid_s_ice_lump",
+      "prepared": "assets/art/hazards/asteroids/asteroid_s_ice_lump.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_s_ice_lump",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "asteroid_s_ice_shard",
+      "prepared": "assets/art/hazards/asteroids/asteroid_s_ice_shard.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_s_ice_shard",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "asteroid_m_iron_lump",
+      "prepared": "assets/art/hazards/asteroids/asteroid_m_iron_lump.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_m_iron_lump",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "asteroid_m_iron_shard",
+      "prepared": "assets/art/hazards/asteroids/asteroid_m_iron_shard.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_m_iron_shard",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "asteroid_m_rust_lump",
+      "prepared": "assets/art/hazards/asteroids/asteroid_m_rust_lump.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_m_rust_lump",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "asteroid_m_rust_shard",
+      "prepared": "assets/art/hazards/asteroids/asteroid_m_rust_shard.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_m_rust_shard",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "asteroid_m_ice_lump",
+      "prepared": "assets/art/hazards/asteroids/asteroid_m_ice_lump.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_m_ice_lump",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "asteroid_m_ice_shard",
+      "prepared": "assets/art/hazards/asteroids/asteroid_m_ice_shard.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_m_ice_shard",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "id": "asteroid_l_iron_lump",
+      "prepared": "assets/art/hazards/asteroids/asteroid_l_iron_lump.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_l_iron_lump",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "id": "asteroid_l_iron_shard",
+      "prepared": "assets/art/hazards/asteroids/asteroid_l_iron_shard.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_l_iron_shard",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "id": "asteroid_l_rust_lump",
+      "prepared": "assets/art/hazards/asteroids/asteroid_l_rust_lump.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_l_rust_lump",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "id": "asteroid_l_rust_shard",
+      "prepared": "assets/art/hazards/asteroids/asteroid_l_rust_shard.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_l_rust_shard",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "id": "asteroid_l_ice_lump",
+      "prepared": "assets/art/hazards/asteroids/asteroid_l_ice_lump.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_l_ice_lump",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "id": "asteroid_l_ice_shard",
+      "prepared": "assets/art/hazards/asteroids/asteroid_l_ice_shard.png",
+      "semantics": {
+        "role": "environment_hazard",
+        "variant_family": "asteroid",
+        "variant_id": "asteroid_l_ice_shard",
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 1,
+        "fps": 12,
+        "loop": true,
+        "columns": 1,
+        "frame_size": [
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "id": "boss_t0_01",
+      "prepared": "assets/art/enemies/boss/boss_t0_01.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "boss",
+        "variant_id": "boss_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            45,
+            81
+          ],
+          [
+            67,
+            81
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff5d34",
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          112,
+          112
+        ]
+      }
+    },
+    {
+      "id": "boss_t0_02",
+      "prepared": "assets/art/enemies/boss/boss_t0_02.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "boss",
+        "variant_id": "boss_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            45,
+            81
+          ],
+          [
+            67,
+            81
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff5a3f",
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          112,
+          112
+        ]
+      }
+    },
+    {
+      "id": "boss_t1_01",
+      "prepared": "assets/art/enemies/boss/boss_t1_01.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "boss",
+        "variant_id": "boss_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            51,
+            94
+          ],
+          [
+            76.5,
+            94
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff5a2f",
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          128,
+          128
+        ]
+      }
+    },
+    {
+      "id": "boss_t1_02",
+      "prepared": "assets/art/enemies/boss/boss_t1_02.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "boss",
+        "variant_id": "boss_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            51,
+            94
+          ],
+          [
+            76.5,
+            94
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff5643",
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          128,
+          128
+        ]
+      }
+    },
+    {
+      "id": "boss_t2_01",
+      "prepared": "assets/art/enemies/boss/boss_t2_01.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "boss",
+        "variant_id": "boss_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            56.5,
+            107
+          ],
+          [
+            88.5,
+            107
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff582c",
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          144,
+          144
+        ]
+      }
+    },
+    {
+      "id": "boss_t2_02",
+      "prepared": "assets/art/enemies/boss/boss_t2_02.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "boss",
+        "variant_id": "boss_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            56.5,
+            107
+          ],
+          [
+            88.5,
+            107
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff5444",
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          144,
+          144
+        ]
+      }
+    },
+    {
+      "id": "boss_t3_01",
+      "prepared": "assets/art/enemies/boss/boss_t3_01.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "boss",
+        "variant_id": "boss_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            62.5,
+            119
+          ],
+          [
+            98.5,
+            119
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff572c",
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          160,
+          160
+        ]
+      }
+    },
+    {
+      "id": "boss_t3_02",
+      "prepared": "assets/art/enemies/boss/boss_t3_02.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "boss",
+        "variant_id": "boss_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            62.5,
+            119
+          ],
+          [
+            98.5,
+            119
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff5446",
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          160,
+          160
+        ]
+      }
+    },
+    {
+      "id": "boss_t4_01",
+      "prepared": "assets/art/enemies/boss/boss_t4_01.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "boss",
+        "variant_id": "boss_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            68,
+            132
+          ],
+          [
+            108.5,
+            132
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff572a",
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          176,
+          176
+        ]
+      }
+    },
+    {
+      "id": "boss_t4_02",
+      "prepared": "assets/art/enemies/boss/boss_t4_02.png",
+      "semantics": {
+        "role": "enemy_hull",
+        "variant_family": "boss",
+        "variant_id": "boss_01",
+        "visual_variation_only": true
+      },
+      "engine_sockets": {
+        "coordinate_space": "animation frame texels; origin at the top-left corner, texel centres at +0.5 (x across, y down, behind the nose)",
+        "texel_xy": [
+          [
+            68,
+            132
+          ],
+          [
+            108.5,
+            132
+          ]
+        ],
+        "inspection_note": "top row of the baked flame in frame 0 of the idle clip, read from a texel dump"
+      },
+      "trail_color": "#ff5446",
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          176,
+          176
+        ]
+      }
+    },
+    {
+      "id": "vfx_icon_boss",
+      "prepared": "assets/art/hud/glyphs/vfx_icon_boss.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 8,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "id": "black_hole_core_ultimate",
+      "prepared": "assets/art/projectiles/player/blackhole/black_hole_core_ultimate.png",
+      "semantics": {
+        "role": "black_hole_hazard_core",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 87,
+        "fps": 16,
+        "loop": true,
+        "columns": 6,
+        "frame_size": [
+          256,
+          256
+        ]
+      },
+      "clips": {
+        "grow": {
+          "from": 0,
+          "to": 11,
+          "fps": 16,
+          "loop": false
+        },
+        "loop": {
+          "from": 12,
+          "to": 35,
+          "fps": 16,
+          "loop": true
+        },
+        "warn": {
+          "from": 36,
+          "to": 51,
+          "fps": 16,
+          "loop": true
+        },
+        "blast": {
+          "from": 52,
+          "to": 86,
+          "fps": 18,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "vfx_dash_plume_vanguard",
+      "prepared": "assets/art/vfx/engine/vfx_dash_plume_vanguard.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 8,
+        "fps": 20,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          64,
+          28
+        ]
+      }
+    },
+    {
+      "id": "vfx_dash_plume_lancer",
+      "prepared": "assets/art/vfx/engine/vfx_dash_plume_lancer.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 8,
+        "fps": 20,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          64,
+          28
+        ]
+      }
+    },
+    {
+      "id": "vfx_dash_plume_demolisher",
+      "prepared": "assets/art/vfx/engine/vfx_dash_plume_demolisher.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 8,
+        "fps": 20,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          64,
+          28
+        ]
+      }
+    },
+    {
+      "id": "enemy_projectile_slow",
+      "prepared": "assets/art/projectiles/enemy/enemy_projectile_slow.png",
+      "semantics": {
+        "role": "hostile_projectile_color",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 12,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          28,
+          28
+        ]
+      }
+    },
+    {
+      "id": "enemy_projectile_split",
+      "prepared": "assets/art/projectiles/enemy/enemy_projectile_split.png",
+      "semantics": {
+        "role": "hostile_projectile_color",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 12,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          28,
+          28
+        ]
+      }
+    },
+    {
+      "id": "enemy_projectile_accel",
+      "prepared": "assets/art/projectiles/enemy/enemy_projectile_accel.png",
+      "semantics": {
+        "role": "hostile_projectile_color",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 12,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          28,
+          28
+        ]
+      }
+    },
+    {
+      "id": "enemy_projectile_child",
+      "prepared": "assets/art/projectiles/enemy/enemy_projectile_child.png",
+      "semantics": {
+        "role": "hostile_projectile_color",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 6,
+        "fps": 12,
+        "loop": true,
+        "columns": 5,
+        "frame_size": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "id": "vfx_fog_puff_a",
+      "prepared": "assets/art/vfx/screen/vfx_fog_puff_a.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 3,
+        "fps": 3,
+        "loop": true,
+        "columns": 3,
+        "frame_size": [
+          160,
+          160
+        ]
+      }
+    },
+    {
+      "id": "vfx_fog_puff_b",
+      "prepared": "assets/art/vfx/screen/vfx_fog_puff_b.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 3,
+        "fps": 3,
+        "loop": true,
+        "columns": 3,
+        "frame_size": [
+          160,
+          160
+        ]
+      }
+    },
+    {
+      "id": "vfx_fog_puff_c",
+      "prepared": "assets/art/vfx/screen/vfx_fog_puff_c.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 3,
+        "fps": 3,
+        "loop": true,
+        "columns": 3,
+        "frame_size": [
+          160,
+          160
+        ]
+      }
+    },
+    {
+      "id": "vfx_fog_puff_d",
+      "prepared": "assets/art/vfx/screen/vfx_fog_puff_d.png",
+      "semantics": {
+        "role": "pixel_vfx",
+        "variant_family": null,
+        "variant_id": null,
+        "visual_variation_only": false
+      },
+      "anim": {
+        "frames": 3,
+        "fps": 3,
+        "loop": true,
+        "columns": 3,
+        "frame_size": [
+          160,
+          160
+        ]
+      }
+    }
+  ],
+  "ui_icon_contract": {
+    "upgrade_lookup_order": [
+      "upgrade_rage_core",
+      "upgrade_weapon_synergy",
+      "upgrade_xp_amplifier",
+      "upgrade_med_drop",
+      "upgrade_dash_cdr",
+      "upgrade_dash_duration",
+      "upgrade_compact_hull",
+      "upgrade_all_dmg",
+      "upgrade_all_cdr",
+      "upgrade_revive",
+      "upgrade_twin_volley",
+      "upgrade_piercing_rounds",
+      "upgrade_blast_rounds",
+      "upgrade_point_blank",
+      "upgrade_frost_rounds"
+    ],
+    "branch_lookup_order": [
+      "upgrade_all_dmg",
+      "upgrade_all_cdr",
+      "branch_magnet_radius",
+      "branch_ec_bonus",
+      "branch_max_hp",
+      "branch_move_speed",
+      "branch_crit_chance",
+      "branch_crit_damage"
+    ],
+    "weapon_lookup_order": [
+      "weapon_short_gun",
+      "weapon_scatter_gun",
+      "weapon_piercing_gun",
+      "weapon_bomb_gun",
+      "weapon_seed_gun",
+      "weapon_ricochet_gun",
+      "weapon_decoy_gun",
+      "weapon_blackhole_gun"
+    ],
+    "branch_aliases": {
+      "branch_0": "upgrade_all_dmg",
+      "branch_1": "upgrade_all_cdr"
+    },
+    "pending_ids": [],
+    "review_status": "candidate assets; native UI testing required"
+  },
+  "weapon_icon_contract": {
+    "lookup_order": [
+      {
+        "slot_index": 0,
+        "weapon_id": 0,
+        "ultimate_weapon_id": 20,
+        "icon_asset_id": "weapon_short_gun",
+        "projectile_asset_id": "short_gun_normal",
+        "icon_source": "dedicated semantic weapon-family UI pictogram",
+        "review_status": "candidate; native UI readability and role clarity not yet approved"
+      },
+      {
+        "slot_index": 1,
+        "weapon_id": 1,
+        "ultimate_weapon_id": 21,
+        "icon_asset_id": "weapon_scatter_gun",
+        "projectile_asset_id": "scatter_gun_normal",
+        "icon_source": "dedicated semantic weapon-family UI pictogram",
+        "review_status": "candidate; native UI readability and role clarity not yet approved"
+      },
+      {
+        "slot_index": 2,
+        "weapon_id": 2,
+        "ultimate_weapon_id": 22,
+        "icon_asset_id": "weapon_piercing_gun",
+        "projectile_asset_id": "piercing_gun_normal",
+        "icon_source": "dedicated semantic weapon-family UI pictogram",
+        "review_status": "candidate; native UI readability and role clarity not yet approved"
+      },
+      {
+        "slot_index": 3,
+        "weapon_id": 3,
+        "ultimate_weapon_id": 23,
+        "icon_asset_id": "weapon_bomb_gun",
+        "projectile_asset_id": "bomb_gun_normal",
+        "icon_source": "dedicated semantic weapon-family UI pictogram",
+        "review_status": "candidate; native UI readability and role clarity not yet approved"
+      },
+      {
+        "slot_index": 4,
+        "weapon_id": 4,
+        "ultimate_weapon_id": 24,
+        "icon_asset_id": "weapon_seed_gun",
+        "projectile_asset_id": "seed_gun_normal",
+        "icon_source": "dedicated semantic weapon-family UI pictogram",
+        "review_status": "candidate; native UI readability and role clarity not yet approved"
+      },
+      {
+        "slot_index": 5,
+        "weapon_id": 5,
+        "ultimate_weapon_id": 25,
+        "icon_asset_id": "weapon_ricochet_gun",
+        "projectile_asset_id": "ricochet_gun_normal",
+        "icon_source": "dedicated semantic weapon-family UI pictogram",
+        "review_status": "candidate; native UI readability and role clarity not yet approved"
+      },
+      {
+        "slot_index": 6,
+        "weapon_id": 6,
+        "ultimate_weapon_id": 26,
+        "icon_asset_id": "weapon_decoy_gun",
+        "icon_source": "dedicated semantic weapon-family UI pictogram",
+        "review_status": "candidate; native UI readability and role clarity not yet approved"
+      },
+      {
+        "slot_index": 7,
+        "weapon_id": 7,
+        "ultimate_weapon_id": 27,
+        "icon_asset_id": "weapon_blackhole_gun",
+        "projectile_asset_id": "blackhole_gun_normal",
+        "icon_source": "dedicated procedural containment hardware icon",
+        "review_status": "runtime candidate; independent visual review pending"
+      }
+    ],
+    "ultimate_slots_reuse_icon_asset": true,
+    "source_data": "assets/art/<icon_asset_id>.png",
+    "projectile_fallback_source_data": "assets/art/<projectile_asset_id>.png"
+  },
+  "engine_socket_convention": "engine_sockets.texel_xy lists the [x, y] nozzle mouths in texels of one animation frame, origin at the top-left corner (texel centres at +0.5); a socket is the horizontal centre and top edge of the topmost row of a baked flame in frame 0 of the idle clip; one socket per baked flame, 1 to 3 per hull; raster alpha is separately preserved through alpha trim threshold 8/255"
+}

@@ -1,0 +1,25 @@
+{
+  "aoe": {
+    "damage_mult": 1.0,
+    "radius": 40.0
+  },
+  "critical_hit": {
+    "chance": 0.1,
+    "multiplier": 1.5
+  },
+  "decoy": {
+    "attract_radius": 500.0
+  },
+  "ricochet": {
+    "blast_damage_fraction": 0.3
+  },
+  "black_hole": {
+    "growth_seconds": 2.2,
+    "warning_seconds": 0.5,
+    "initial_radius": 90.0,
+    "max_radius": 230.0,
+    "blast_radius": 150.0,
+    "acceleration": 3000.0,
+    "boss_pull_factor": 0.25
+  }
+}

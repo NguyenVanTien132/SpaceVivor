@@ -1,0 +1,114 @@
+{
+  "loadout": {
+    "second_slot_level": 4,
+    "third_slot_level": 8,
+    "cast_gap_seconds": 1.5,
+    "unlock_levels": {
+      "charge": 1,
+      "spray": 4,
+      "summon": 6,
+      "mutation_field": 8,
+      "mine_ring": 10,
+      "noise": 12
+    }
+  },
+  "bullet_spray": {
+    "cooldown": 4.5,
+    "count": 8,
+    "damage": 40.0,
+    "lifetime": 2.5,
+    "fan_degrees": 40.0,
+    "pincer_offset_degrees": 32.0,
+    "unlock_pincer": 6,
+    "pincer_chance": 0.5,
+    "slow_bullet": { "unlock": 6, "chance": 0.2, "chance_max": 0.4, "seconds": 3.0, "fraction": 0.5 },
+    "split_bullet": {
+      "unlock": 10, "chance": 0.1, "chance_max": 0.2, "damage_mult": 0.5, "child_lifetime": 1.5,
+      "child_radius_mult": 0.7, "spread_min": 0.7, "spread_max": 1.4
+    },
+    "accel_bullet": {
+      "unlock": 10, "chance": 0.1, "chance_max": 0.2,
+      "start_speed_mult": 0.35, "end_speed_mult": 1.8, "seconds": 1.5
+    }
+  },
+  "charge_attack": {
+    "cooldown": 6.5,
+    "warning_time": 0.8,
+    "duration": 0.6,
+    "damage": 50.0,
+    "turn_rate": 1.5,
+    "warning_floor": 0.65
+  },
+  "summon_swarm": {
+    "cooldown": 10.0,
+    "count": 9,
+    "minion_speed_mult": 1.5,
+    "minion_hp_mult": 1.5,
+    "swarm_spawn_radius": 100.0,
+    "cone_half_angle": 0.85
+  },
+  "mine_ring": {
+    "trigger_hp_fraction": 0.7,
+    "rings": 2,
+    "margin": 140.0,
+    "ring_gap": 380.0,
+    "spacing_factor": 0.92,
+    "spacing_factor_min": 0.65,
+    "sensor_radius": 190.0,
+    "lifetime": 25.0,
+    "arming_seconds": 0.6,
+    "retry_seconds": 2.0
+  },
+  "noise": {
+    "blend_seconds": 1.5,
+    "decay_seconds": 6.0,
+    "cloud_count": 5,
+    "cloud_count_max": 20,
+    "diameter_min": 320.0,
+    "diameter_max": 480.0,
+    "diameter_max_at_max_threat": 960.0,
+    "speed": 22.0,
+    "speed_max": 60.0,
+    "alpha": 0.45,
+    "alpha_max": 0.8,
+    "life_min": 7.0,
+    "life_max": 13.0,
+    "safe_coverage": 0.4,
+    "safe_radius": 150.0
+  },
+  "mutation_field": {
+    "chance_base": 0.45,
+    "chance_base_max": 0.75,
+    "chance_ramp_per_second": 0.01,
+    "chance_max": 1.0,
+    "max_concurrent_ranged": 12,
+    "ranged_min_threat": 6,
+    "mutation_weights": {
+      "dash": 1.0,
+      "ranged": 1.0,
+      "stats": 1.0
+    },
+    "stat_mutation": {
+      "hp_bonus_per_stack": 0.2,
+      "speed_bonus_per_stack": 0.1,
+      "hitbox_bonus_per_stack": 0.05
+    }
+  },
+  "ability_scaling": {
+    "threat_level_end": 30,
+    "cooldown_mult_per_level": 0.05,
+    "cooldown_mult_floor": 0.45,
+    "spray_count_max": 20,
+    "spray_fan_degrees_max": 80.0,
+    "spray_lifetime_max": 4.5,
+    "charge_warning_min": 0.55,
+    "charge_duration_max": 1.6,
+    "damage_mult_per_level": 0.05,
+    "damage_mult_cap": 3.0,
+    "swarm_count_per_level": 0.5,
+    "swarm_count_max": 24,
+    "cast_gap_reduction": 0.4,
+    "spray_speed_bonus": 0.3,
+    "charge_speed_bonus": 0.25
+  }
+}

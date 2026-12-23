@@ -1,0 +1,15 @@
+{
+  "steering": {
+    "turn_rate_force_scale": 7.5,
+    "direct_seek_dash_force_mult": 6.0,
+    "seek_min_distance": 0.3,
+    "pursuit_intercept_max_time": 0.75,
+    "player_standstill_threshold": 2.0
+  },
+  "targeting": {
+    "linemax_raycast_count": 90,
+    "large_target_radius": 40.0,
+    "large_target_priority": 0.2,
+    "linemax_large_target_weight": 6.0
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "screen_shake": {
+    "contact": {
+      "magnitude": 4.0,
+      "duration": 0.25
+    },
+    "enemy_death": {
+      "magnitude": 0.0,
+      "duration": 0.0
+    },
+    "boss_death": {
+      "magnitude": 8.0,
+      "duration": 0.6
+    }
+  },
+  "hit_stop_duration": 0.1,
+  "heavy_kill_hit_stop": 0.025,
+  "heavy_kill_hit_stop_cooldown": 0.45,
+  "boss_death_hit_stop": 0.055,
+  "player_death_particles": {
+    "r": 255,
+    "g": 200,
+    "b": 200,
+    "shockwave_radius": 80.0,
+    "shockwave_lifetime": 0.7,
+    "shake_magnitude": 10.0,
+    "shake_duration": 0.55
+  },
+  "player_death_transition": {
+    "drift_duration": 1.2,
+    "fade_duration": 0.45
+  },
+  "weapon_pickup_visual": {
+    "r": 255,
+    "g": 200,
+    "b": 50
+  },
+  "damage_text": {
+    "base_font": 16.0,
+    "crit_scale": 1.6,
+    "crit_pop_duration": 0.15,
+    "crit_color": {
+      "r": 255,
+      "g": 215,
+      "b": 0
+    },
+    "lifetime": 0.45,
+    "velocity_x_range": 15.0,
+    "velocity_y_base": -30.0,
+    "velocity_y_variance": 20.0,
+    "player_hit_color": {
+      "r": 255,
+      "g": 60,
+      "b": 60
+    }
+  },
+  "level_up": {
+    "shake_magnitude": 0.0,
+    "shake_duration": 0.0
+  },
+  "boss_charge_hit": {
+    "shake_magnitude": 8.0,
+    "shake_duration": 0.2
+  },
+  "hud": {
+    "hp_medium_threshold": 0.6,
+    "hp_low_threshold": 0.2
+  },
+  "gamefeel": {
+    "xp_bar_lerp_speed": 10.0
+  },
+  "pickup_glow": {
+    "radius_mult": 2.6,
+    "alpha": 90,
+    "pulse_speed": 3.0,
+    "pulse_amp": 0.2
+  }
+}

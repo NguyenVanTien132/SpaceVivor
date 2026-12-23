@@ -1,0 +1,545 @@
+{
+  "sounds": {
+    "bullet_fire": {
+      "variants": [
+        "assets/audio/sfx/bullet_fire.wav"
+      ],
+      "bus": "weapon",
+      "gain": 0.48,
+      "cooldown": 0.055,
+      "priority": 170,
+      "spatial": true,
+      "voices": 2
+    },
+    "scatter_fire": {
+      "variants": [
+        "assets/audio/sfx/scatter_fire.wav"
+      ],
+      "bus": "weapon",
+      "gain": 0.45,
+      "cooldown": 0.09,
+      "priority": 170,
+      "spatial": true,
+      "voices": 2
+    },
+    "pierce_fire": {
+      "variants": [
+        "assets/audio/sfx/pierce_fire.wav"
+      ],
+      "bus": "weapon",
+      "gain": 0.48,
+      "cooldown": 0.07,
+      "priority": 170,
+      "spatial": true,
+      "voices": 2
+    },
+    "bomb_fire": {
+      "variants": [
+        "assets/audio/sfx/bomb_fire.wav"
+      ],
+      "bus": "weapon",
+      "gain": 0.54,
+      "cooldown": 0.12,
+      "priority": 170,
+      "spatial": true,
+      "voices": 2
+    },
+    "seed_fire": {
+      "variants": [
+        "assets/audio/sfx/seed_fire.wav"
+      ],
+      "bus": "weapon",
+      "gain": 0.3,
+      "cooldown": 0.09,
+      "priority": 190,
+      "spatial": true,
+      "voices": 2
+    },
+    "ricochet_fire": {
+      "variants": [
+        "assets/audio/sfx/ricochet_fire.wav"
+      ],
+      "bus": "weapon",
+      "gain": 0.4,
+      "cooldown": 0.08,
+      "priority": 170,
+      "spatial": true,
+      "voices": 2
+    },
+    "decoy_fire": {
+      "variants": [
+        "assets/audio/sfx/decoy_fire.wav"
+      ],
+      "bus": "player",
+      "gain": 0.55,
+      "cooldown": 0.15,
+      "priority": 80,
+      "spatial": false,
+      "voices": 3
+    },
+    "blackhole_fire": {
+      "variants": [
+        "assets/audio/sfx/blackhole_fire.wav"
+      ],
+      "bus": "weapon",
+      "gain": 0.58,
+      "cooldown": 0.15,
+      "priority": 75,
+      "spatial": true,
+      "voices": 2
+    },
+    "bullet_impact": {
+      "variants": [
+        "assets/audio/sfx/bullet_impact.wav"
+      ],
+      "bus": "combat",
+      "gain": 0.35,
+      "cooldown": 0.045,
+      "priority": 190,
+      "spatial": true,
+      "voices": 2
+    },
+    "critical_hit": {
+      "variants": [
+        "assets/audio/sfx/critical_hit.wav"
+      ],
+      "bus": "combat",
+      "gain": 0.48,
+      "cooldown": 0.12,
+      "priority": 95,
+      "spatial": true,
+      "voices": 2
+    },
+    "ricochet_hit": {
+      "variants": [
+        "assets/audio/sfx/ricochet_hit.wav"
+      ],
+      "bus": "combat",
+      "gain": 0.3,
+      "cooldown": 0.09,
+      "priority": 190,
+      "spatial": true,
+      "voices": 2
+    },
+    "explosion": {
+      "variants": [
+        "assets/audio/sfx/explosion.wav"
+      ],
+      "bus": "combat",
+      "gain": 0.58,
+      "cooldown": 0.12,
+      "priority": 70,
+      "spatial": true,
+      "voices": 2
+    },
+    "enemy_death": {
+      "variants": [
+        "assets/audio/sfx/enemy_death.wav"
+      ],
+      "bus": "enemy",
+      "gain": 0.38,
+      "cooldown": 0.07,
+      "priority": 185,
+      "spatial": true,
+      "voices": 2
+    },
+    "beta_death": {
+      "variants": [
+        "assets/audio/sfx/beta_death.wav"
+      ],
+      "bus": "enemy",
+      "gain": 0.43,
+      "cooldown": 0.09,
+      "priority": 180,
+      "spatial": true,
+      "voices": 2
+    },
+    "gamma_death": {
+      "variants": [
+        "assets/audio/sfx/gamma_death.wav"
+      ],
+      "bus": "enemy",
+      "gain": 0.4,
+      "cooldown": 0.09,
+      "priority": 180,
+      "spatial": true,
+      "voices": 2
+    },
+    "hollow_death": {
+      "variants": [
+        "assets/audio/sfx/hollow_death.wav"
+      ],
+      "bus": "enemy",
+      "gain": 0.38,
+      "cooldown": 0.09,
+      "priority": 180,
+      "spatial": true,
+      "voices": 2
+    },
+    "enemy_fire": {
+      "variants": [
+        "assets/audio/sfx/enemy_fire.wav"
+      ],
+      "bus": "enemy",
+      "gain": 0.55,
+      "cooldown": 0.13,
+      "priority": 75,
+      "spatial": true,
+      "voices": 2
+    },
+    "enemy_warning": {
+      "variants": [
+        "assets/audio/sfx/enemy_warning.wav"
+      ],
+      "bus": "warning",
+      "gain": 0.55,
+      "cooldown": 0.2,
+      "priority": 25,
+      "spatial": true,
+      "voices": 3
+    },
+    "hollow_dash": {
+      "variants": [
+        "assets/audio/sfx/hollow_dash.wav"
+      ],
+      "bus": "enemy",
+      "gain": 0.48,
+      "cooldown": 0.18,
+      "priority": 75,
+      "spatial": true,
+      "voices": 2
+    },
+    "dash": {
+      "variants": [
+        "assets/audio/sfx/dash.wav"
+      ],
+      "bus": "player",
+      "gain": 0.58,
+      "cooldown": 0.18,
+      "priority": 50,
+      "spatial": false,
+      "voices": 3
+    },
+    "overclock": {
+      "variants": [
+        "assets/audio/sfx/overclock.wav"
+      ],
+      "bus": "player",
+      "gain": 0.65,
+      "cooldown": 0.2,
+      "priority": 30,
+      "spatial": false,
+      "voices": 3
+    },
+    "time_freeze": {
+      "variants": [
+        "assets/audio/sfx/time_freeze.wav"
+      ],
+      "bus": "player",
+      "gain": 0.7,
+      "cooldown": 0.2,
+      "priority": 30,
+      "spatial": false,
+      "voices": 3
+    },
+    "suppression": {
+      "variants": [
+        "assets/audio/sfx/suppression.wav"
+      ],
+      "bus": "player",
+      "gain": 0.68,
+      "cooldown": 0.2,
+      "priority": 30,
+      "spatial": false,
+      "voices": 3
+    },
+    "player_hit": {
+      "variants": [
+        "assets/audio/sfx/player_hit.wav"
+      ],
+      "bus": "player",
+      "gain": 0.78,
+      "cooldown": 0.14,
+      "priority": 15,
+      "spatial": false,
+      "voices": 3
+    },
+    "player_death": {
+      "variants": [
+        "assets/audio/sfx/player_death.wav"
+      ],
+      "bus": "warning",
+      "gain": 0.85,
+      "cooldown": 2,
+      "priority": 0,
+      "spatial": false,
+      "voices": 3
+    },
+    "gem_pickup": {
+      "variants": [
+        "assets/audio/sfx/gem_pickup.wav"
+      ],
+      "bus": "reward",
+      "gain": 0.3,
+      "cooldown": 0.055,
+      "priority": 180,
+      "spatial": false,
+      "voices": 3
+    },
+    "health_pickup": {
+      "variants": [
+        "assets/audio/sfx/health_pickup.wav"
+      ],
+      "bus": "reward",
+      "gain": 0.6,
+      "cooldown": 0.2,
+      "priority": 65,
+      "spatial": false,
+      "voices": 3
+    },
+    "magnet_pickup": {
+      "variants": [
+        "assets/audio/sfx/magnet_pickup.wav"
+      ],
+      "bus": "reward",
+      "gain": 0.55,
+      "cooldown": 0.3,
+      "priority": 65,
+      "spatial": false,
+      "voices": 3
+    },
+    "weapon_pickup": {
+      "variants": [
+        "assets/audio/sfx/weapon_pickup.wav"
+      ],
+      "bus": "reward",
+      "gain": 0.6,
+      "cooldown": 0.25,
+      "priority": 40,
+      "spatial": false,
+      "voices": 3
+    },
+    "level_up": {
+      "variants": [
+        "assets/audio/sfx/level_up.wav"
+      ],
+      "bus": "reward",
+      "gain": 0.72,
+      "cooldown": 0.5,
+      "priority": 10,
+      "spatial": false,
+      "voices": 3
+    },
+    "ui_click": {
+      "variants": [
+        "assets/audio/sfx/ui_click.wav"
+      ],
+      "bus": "ui",
+      "gain": 0.55,
+      "cooldown": 0.05,
+      "priority": 30,
+      "spatial": false,
+      "voices": 3
+    },
+    "ui_hover": {
+      "variants": [
+        "assets/audio/sfx/ui_hover.wav"
+      ],
+      "bus": "ui",
+      "gain": 0.22,
+      "cooldown": 0.07,
+      "priority": 100,
+      "spatial": false,
+      "voices": 3
+    },
+    "ui_back": {
+      "variants": [
+        "assets/audio/sfx/ui_back.wav"
+      ],
+      "bus": "ui",
+      "gain": 0.38,
+      "cooldown": 0.12,
+      "priority": 30,
+      "spatial": false,
+      "voices": 3
+    },
+    "pause": {
+      "variants": [
+        "assets/audio/sfx/pause.wav"
+      ],
+      "bus": "ui",
+      "gain": 0.4,
+      "cooldown": 0.15,
+      "priority": 25,
+      "spatial": false,
+      "voices": 3
+    },
+    "resume": {
+      "variants": [
+        "assets/audio/sfx/resume.wav"
+      ],
+      "bus": "ui",
+      "gain": 0.4,
+      "cooldown": 0.15,
+      "priority": 25,
+      "spatial": false,
+      "voices": 3
+    },
+    "boss_roar": {
+      "variants": [
+        "assets/audio/sfx/boss_roar.wav"
+      ],
+      "bus": "warning",
+      "gain": 0.82,
+      "cooldown": 0.8,
+      "priority": 0,
+      "spatial": false,
+      "voices": 3
+    },
+    "boss_warning": {
+      "variants": [
+        "assets/audio/sfx/boss_warning.wav"
+      ],
+      "bus": "warning",
+      "gain": 0.8,
+      "cooldown": 0.25,
+      "priority": 0,
+      "spatial": true,
+      "voices": 3
+    },
+    "boss_charge": {
+      "variants": [
+        "assets/audio/sfx/boss_charge.wav"
+      ],
+      "bus": "warning",
+      "gain": 0.7,
+      "cooldown": 0.3,
+      "priority": 15,
+      "spatial": true,
+      "voices": 3
+    },
+    "boss_spray": {
+      "variants": [
+        "assets/audio/sfx/boss_spray.wav"
+      ],
+      "bus": "warning",
+      "gain": 0.65,
+      "cooldown": 0.3,
+      "priority": 20,
+      "spatial": true,
+      "voices": 3
+    },
+    "boss_summon": {
+      "variants": [
+        "assets/audio/sfx/boss_summon.wav"
+      ],
+      "bus": "warning",
+      "gain": 0.65,
+      "cooldown": 0.4,
+      "priority": 20,
+      "spatial": true,
+      "voices": 3
+    },
+    "boss_corruption": {
+      "variants": [
+        "assets/audio/sfx/boss_corruption.wav"
+      ],
+      "bus": "warning",
+      "gain": 0.7,
+      "cooldown": 0.4,
+      "priority": 20,
+      "spatial": false,
+      "voices": 3
+    },
+    "boss_death": {
+      "variants": [
+        "assets/audio/sfx/boss_death.wav"
+      ],
+      "bus": "warning",
+      "gain": 0.85,
+      "cooldown": 1,
+      "priority": 0,
+      "spatial": false,
+      "voices": 3
+    },
+    "collector_spawn": {
+      "variants": [
+        "assets/audio/sfx/collector_spawn.wav"
+      ],
+      "bus": "warning",
+      "gain": 0.6,
+      "cooldown": 0.6,
+      "priority": 25,
+      "spatial": false,
+      "voices": 3
+    },
+    "collector_death": {
+      "variants": [
+        "assets/audio/sfx/collector_death.wav"
+      ],
+      "bus": "reward",
+      "gain": 0.66,
+      "cooldown": 0.5,
+      "priority": 30,
+      "spatial": false,
+      "voices": 3
+    },
+    "mine_warning": {
+      "variants": [
+        "assets/audio/sfx/mine_warning.wav"
+      ],
+      "bus": "warning",
+      "gain": 0.65,
+      "cooldown": 0.15,
+      "priority": 10,
+      "spatial": true,
+      "voices": 3
+    },
+    "blackhole_warning": {
+      "variants": [
+        "assets/audio/sfx/blackhole_warning.wav"
+      ],
+      "bus": "warning",
+      "gain": 0.68,
+      "cooldown": 0.7,
+      "priority": 10,
+      "spatial": true,
+      "voices": 3
+    },
+    "blackhole_burst": {
+      "variants": [
+        "assets/audio/sfx/blackhole_burst.wav"
+      ],
+      "bus": "warning",
+      "gain": 0.75,
+      "cooldown": 0.5,
+      "priority": 15,
+      "spatial": true,
+      "voices": 3
+    }
+  },
+  "music": {
+    "menu": "assets/audio/music/menu.ogg",
+    "gameplay": "assets/audio/music/gameplay.ogg",
+    "boss": "assets/audio/music/boss.ogg"
+  },
+  "config": {
+    "pool_size": 96,
+    "max_concurrent_per_sound": 3,
+    "duck_duration": 0.65,
+    "duck_level": 0.48,
+    "max_hear_dist": 1000.0,
+    "pitch_variation": 0.018,
+    "on_kill_shot_volume": 0.8,
+    "on_kill_shot_priority": 16
+  },
+  "buses": {
+    "weapon": 0.72,
+    "combat": 0.66,
+    "enemy": 0.64,
+    "player": 0.85,
+    "warning": 0.9,
+    "reward": 0.72,
+    "ui": 0.65
+  }
+}

@@ -1,0 +1,23 @@
+# Build output
+/build/
+/build-asan/
+/build-exe/
+/build-demo/
+/exe/
+/out/
+
+# Local runtime state
+/save/
+/imgui.ini
+
+# IDE and operating-system files
+/.vs/
+/.vscode/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+
+# Python bytecode
+__pycache__/
+*.pyc
